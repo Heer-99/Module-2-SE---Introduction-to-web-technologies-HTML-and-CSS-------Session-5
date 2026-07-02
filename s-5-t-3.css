@@ -1,0 +1,14 @@
+button{
+    background-color:#e23744;
+    color:white;
+    font-family:Arial, sans-serif;
+    font-size:16px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#c81d31;
+}
